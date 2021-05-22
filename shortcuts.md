@@ -1,0 +1,1 @@
+ctrl + end - go to the end of the user filters.
